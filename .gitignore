@@ -1,0 +1,7 @@
+node_modules
+out
+.env
+
+# Fotos, vídeos e músicas NÃO vão para o GitHub (privacidade dos amigos + direitos autorais das músicas).
+public/midia/*
+!public/midia/LEIA-ME.md

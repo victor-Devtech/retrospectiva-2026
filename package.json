@@ -1,0 +1,29 @@
+{
+  "name": "retrospectiva-amigos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Retrospectiva 2026 — 3M + V (Remotion)",
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio",
+    "manifest": "node scripts/gen-manifest.mjs",
+    "check": "node scripts/gen-manifest.mjs && tsc --noEmit",
+    "render": "remotion render Retrospectiva out/retrospectiva-2026.mp4",
+    "render:draft": "remotion render Retrospectiva out/rascunho.mp4 --scale=0.5 --crf=28",
+    "still": "remotion still Retrospectiva out/frame.png"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/media-parser": "4.0.548",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "image-size": "^2.3.0",
+    "typescript": "^5.9.3"
+  }
+}
